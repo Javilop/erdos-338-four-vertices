@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Four vertices detect equality of additive orders"
+type: software
+message: "Please cite the exact code revision, the paper and the relevant prior work."
+authors:
+  - family-names: Lopez
+    given-names: Javi
+license: Apache-2.0
+preferred-citation:
+  type: unpublished
+  title: "Four vertices detect equality of additive orders"
+  authors:
+    - family-names: Lopez
+      given-names: Javi
+  year: 2026
+  url: "https://github.com/Javilop/erdos-338-restricted-order/blob/fe3dc1ce0e5372a87f6b8a62bfc62475d0e70d96/papers/four-vertices.pdf"

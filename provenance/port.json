@@ -1,0 +1,679 @@
+{
+  "sources": {
+    "iqbal": "https://github.com/abdulrahimiqbal/erdos338-complete/tree/07b506a8eb99095f154b56002b11b180aa406512",
+    "base": "https://github.com/Javilop/erdos-338-restricted-order/tree/f5c7e87e000cfc99524b47696b660060d33a0c69",
+    "sharpness": "https://github.com/Javilop/erdos-338-restricted-order/tree/681ed602dd3016a4548f9e700a32c9a2b469e683"
+  },
+  "modules": {
+    "Erdos338.Defs": {
+      "source": "iqbal",
+      "header": "unchanged",
+      "sha256": "29b3a3fec337fe69e0168a318a8787604f8747b5e81d24cade9a4c6b4a6cac88"
+    },
+    "Erdos338.SupportPeeling": {
+      "source": "iqbal",
+      "header": "unchanged",
+      "sha256": "41d1212010dfa265f27bea0a08f5bd45ce24e31dd4b85e36c3dab4f1dcc160f3"
+    },
+    "Erdos338.FiniteKneser": {
+      "source": "iqbal",
+      "header": "unchanged",
+      "sha256": "8e53e39b84028f7aeaf12d0d4351fa48f028c6febb4ed551072c79ef04db6ea9"
+    },
+    "Erdos338.UniformLocal": {
+      "source": "iqbal",
+      "header": "unchanged",
+      "sha256": "c48a71573a2c7af2f89a57ecc92be743849c4a0fa2cbd7785b85b924568505e5"
+    },
+    "Erdos338.MainCore": {
+      "source": "iqbal",
+      "header": "unchanged",
+      "sha256": "f69a6b17501d8836f801b29f5de6cad5f648a62176f3359284f140def30f1f40"
+    },
+    "Erdos338.InfiniteKneser": {
+      "source": "iqbal",
+      "header": "unchanged",
+      "sha256": "a3a22d6f8e6659f9a976cafc76d684443b2c7b5e045bd724ae5e9a2e1eeee224"
+    },
+    "Erdos338.Records": {
+      "source": "iqbal",
+      "header": "unchanged",
+      "sha256": "e6a8fcbf14f04dd0b8981cd9d4a679464845864e4c56a947102745812459ab80"
+    },
+    "Erdos338.Main": {
+      "source": "iqbal",
+      "header": "unchanged",
+      "sha256": "075d8ad3e4bebb89b850c6b0f84bdfc43bdf91cb747eacf7ca19a9f10ae9152a"
+    },
+    "Erdos338.Part1": {
+      "source": "iqbal",
+      "header": "unchanged",
+      "sha256": "ca956f0c2fc8583a9de72b997fbc6909cc5bc275b2f6a9fa64b68465674ec428"
+    },
+    "Erdos338.EqOrderObstruction": {
+      "source": "iqbal",
+      "header": "unchanged",
+      "sha256": "2b2dc06de7d9249c75ea4e1d70d9ef4751715ae4ba44e93739e6f6818170c039"
+    },
+    "Erdos338": {
+      "source": "iqbal",
+      "header": "unchanged",
+      "sha256": "a4cc05fa05a3fc7f6d0604fb5e6f3453fd113af1075a24506c68aff2d0c71f67"
+    },
+    "Progressions": {
+      "source": "base",
+      "header": "public",
+      "sha256": "5db0525713547a619bdae57d43f334f54b1930d5349515ddaf65ae1d52fa592e"
+    },
+    "Relations": {
+      "source": "base",
+      "header": "public",
+      "sha256": "eccea460490400e2c43bf3d99fe09d7d917bac70dbbadb1cf663648424a26e04"
+    },
+    "Expansion": {
+      "source": "base",
+      "header": "public",
+      "sha256": "4632bc3676919b2ece77f4e4bf8cb99f1f0a015a8c0e89d4ad30d0cc780dc38f"
+    },
+    "Equality": {
+      "source": "base",
+      "header": "public",
+      "sha256": "3b9abfe6ed3e66b50c95fe85ad652ed3f6e234746ee88c5a6150a6c858e9fb4e"
+    },
+    "Binomial": {
+      "source": "base",
+      "header": "public",
+      "sha256": "7cdff85074c8278148fde935d0029db14eadfc208302e13a581c25353c772a46"
+    },
+    "Table": {
+      "source": "base",
+      "header": "public",
+      "sha256": "afb74132ceae47961bad03ad207765cad59197881a2fc08a0b84ee6420fdf7f1"
+    },
+    "Transform": {
+      "source": "base",
+      "header": "public",
+      "sha256": "e3d184566d7f66a4316006b97b373dbea76d917e755e440bed5ffe7dd12c5aee"
+    },
+    "Bounds": {
+      "source": "base",
+      "header": "public",
+      "sha256": "0ea65db803edd5ccb928f51e302d8390f0e4e2f35c848b879b33263d0e7d12c8"
+    },
+    "Primitive": {
+      "source": "base",
+      "header": "public",
+      "sha256": "025277e7cd76a538bdcf3098f7002cbe46d2164172855e6b345d4021306e1c68"
+    },
+    "Intervals": {
+      "source": "base",
+      "header": "public",
+      "sha256": "56a29c6bae83f09f5ed9b1e16bf3228b4c97898b36b19002af04e6068ecbb91a"
+    },
+    "Priority": {
+      "source": "base",
+      "header": "public",
+      "sha256": "4af6ced2f035de516cf00886dc046da160f00de490cb0f76ec2543eaf56b4551"
+    },
+    "Endpoints": {
+      "source": "base",
+      "header": "public",
+      "sha256": "0fc0c123508ca04c9ba51722e2bf51a72219988bdef7d3e2ea3af874caab25ef"
+    },
+    "LexExcess": {
+      "source": "base",
+      "header": "public",
+      "sha256": "12eaa988584a114bae1caa7de65ae3740253a1c1a2ecb498aa3f5151aece552a"
+    },
+    "Arrows": {
+      "source": "base",
+      "header": "public",
+      "sha256": "89a09645dde3e02a8dae7d36d97efd2ab0359072dfa3cef04b2040e0d0e85fe7"
+    },
+    "Duplicate": {
+      "source": "base",
+      "header": "public",
+      "sha256": "38983befe2b8bf68d0d45dc8f0a269948c5d31d625ea74f5ba6ca67d94adf8fe"
+    },
+    "Optimal": {
+      "source": "base",
+      "header": "public",
+      "sha256": "dea234b46774e0c3900a24a4f8ce85065d06a00ac6ae70780b0c28ba4d3b2571"
+    },
+    "LinearRule": {
+      "source": "base",
+      "header": "public",
+      "sha256": "a4175d95fb6f122630c5fb2bf9952f3db83c206049ae1e51b2f6cafdd1b7d8dd"
+    },
+    "Dilates": {
+      "source": "base",
+      "header": "public",
+      "sha256": "55561d7aef0c3df1cd5e0345be657e75acd9d73e7aac310e4eedb28d124286e1"
+    },
+    "Symbols": {
+      "source": "base",
+      "header": "public",
+      "sha256": "605567a7c3d1d43626b88182d6cfaadeb60499f26095a12201299cc497c3157a"
+    },
+    "Rearrange": {
+      "source": "base",
+      "header": "public",
+      "sha256": "abf4d19e48300a5a2e8a0aacde83405e09b8910b5b2fdad35ff89b272e985f50"
+    },
+    "Normalize": {
+      "source": "base",
+      "header": "public",
+      "sha256": "d9696a5d45a9c60d5d3f64e6719a776d387d9c305c618fd26584f11b9a01b0f6"
+    },
+    "SignCell": {
+      "source": "base",
+      "header": "public",
+      "sha256": "0d3cef9d5c5b8fdf839d30627c19c0f2b3382ac08b74ae657b8e543c4fbb7a80"
+    },
+    "Transport": {
+      "source": "base",
+      "header": "public",
+      "sha256": "df55f39a69baffeab874c166c2e9a6e2e2e0bd3379eabcdd21fad636dad50333"
+    },
+    "Invariant": {
+      "source": "base",
+      "header": "public",
+      "sha256": "590c5bc5ffabdaad5b3f6c6e31098dde82cfd8ce3053672602777f17805eacba"
+    },
+    "Scalar": {
+      "source": "base",
+      "header": "public",
+      "sha256": "c912a8b85658b724f7a685b2cad167493cf6cc6236956675435948560b0021e7"
+    },
+    "Derivative": {
+      "source": "base",
+      "header": "public",
+      "sha256": "ba839756aa886765c7ca7541e880ba6027e14dbf52cb6fb7a7458d697b3b45ed"
+    },
+    "RigidityCore": {
+      "source": "base",
+      "header": "unchanged",
+      "sha256": "6aac9c55374e0bf472de11e80e7f1e3730db31a966d06b9ccfb77c3d8ed8e7a2"
+    },
+    "RigidityLabels": {
+      "source": "base",
+      "header": "unchanged",
+      "sha256": "24819df5f447fadc1b425128ba626cd601120320bd71ee3708dba1b6dbae7276"
+    },
+    "Rigidity": {
+      "source": "base",
+      "header": "unchanged",
+      "sha256": "a1b127121ea47e02c2e3398d9a1dda4b79335c3b04e6d666fff483ca1dd3122a"
+    },
+    "Petal": {
+      "source": "base",
+      "header": "unchanged",
+      "sha256": "72c6459f50eb432efb3ea3d85c2b932122fa037f68007b961a40736bce70b358"
+    },
+    "PetalCore": {
+      "source": "base",
+      "header": "unchanged",
+      "sha256": "94a9d6f634a2d05c94142a155fdf06f7247261e124cb8894918cbd5e8927bf98"
+    },
+    "PetalGap": {
+      "source": "base",
+      "header": "unchanged",
+      "sha256": "11a564c6f070cc1bb2df57e1a3a15dfdda03454612b86520018248a752cab516"
+    },
+    "BadFlower": {
+      "source": "base",
+      "header": "unchanged",
+      "sha256": "687d858f8f5aeb801ca11bfe797d015fa84b202b6a3d63cfc0c00caddbbb6c5e"
+    },
+    "DenseOverlap": {
+      "source": "base",
+      "header": "unchanged",
+      "sha256": "c2100b26a6d99ee6b44c06fb2f2dc6630be0b851362dc51f34c264833c06e3d6"
+    },
+    "Assignments": {
+      "source": "base",
+      "header": "public",
+      "sha256": "fd407548fff0f921e1821357945864f644edef473bd9d5d87875647dcddaa666"
+    },
+    "RestrictedRoot": {
+      "source": "base",
+      "header": "public",
+      "sha256": "05380f533528991828032215977bab21e23dc0e70a0e7d036b02952f7200cd96"
+    },
+    "JointSlots": {
+      "source": "base",
+      "header": "public",
+      "sha256": "a4a396ca399c238c920a9ff0bf73d08b8139086edaf0982375a88d51b7ba18f9"
+    },
+    "OverlapLaw": {
+      "source": "base",
+      "header": "public",
+      "sha256": "fcbef4dd061d5503bf33ed9881b4766d1f1a7a8703072da469f039412c383e27"
+    },
+    "Realization": {
+      "source": "base",
+      "header": "public",
+      "sha256": "38ac90e68fb64487f8a177c8fe80365a3ba0f34a8ae4ae2e0d0708e56318e921"
+    },
+    "PrivateExcess": {
+      "source": "base",
+      "header": "public",
+      "sha256": "23686c39f315ac16274fd60b4fce9da032124dcbd01b34f2d7690060e7db9be7"
+    },
+    "ExactOverlap": {
+      "source": "base",
+      "header": "public",
+      "sha256": "ea6e574d147d81c1f5196a9a6755f423a03fb63246b38b34abf08a58eb4ce5ab"
+    },
+    "OrderCriterion": {
+      "source": "base",
+      "header": "public",
+      "sha256": "5f4e75a2dbcad613ce2c69aa5c5bd83109e52c752cbd4911541d0d59961927bd"
+    },
+    "Rows": {
+      "source": "base",
+      "header": "public",
+      "sha256": "d86a43cb7f0649b7e6fb67e31e78938901e5a5cf7b7b1e8128d20115f81b747c"
+    },
+    "Law": {
+      "source": "base",
+      "header": "public",
+      "sha256": "7aa56262757febaacae72c4161e3b740f74a08e71c2192ae822ac0e42a1dc3e3"
+    },
+    "Profile": {
+      "source": "base",
+      "header": "public",
+      "sha256": "661d473ed3f974c60ece893a3713d0b3ffeed9580663735683a6d884ab2c9a2a"
+    },
+    "Colour": {
+      "source": "base",
+      "header": "public",
+      "sha256": "a2e2b83df97b3708e643897294effa74ed273eec9fcfac379c14a9f304414e56"
+    },
+    "Sparse": {
+      "source": "base",
+      "header": "public",
+      "sha256": "2ca477fd566578ea88c16ec466fb60fa4411bed1e271e160c64b8810f3c663e4"
+    },
+    "Density": {
+      "source": "base",
+      "header": "public",
+      "sha256": "508f9ff57238845a67443082bfab729631173a9759c9417d59370a5558c4f7b6"
+    },
+    "FiniteTest": {
+      "source": "base",
+      "header": "public",
+      "sha256": "3b77f763f097456c3da0c1ccd27451dc82c75abeb910b8a437fa3eb29e6088cb"
+    },
+    "Even": {
+      "source": "base",
+      "header": "public",
+      "sha256": "589c6cb206a47cd5c8a4d267f97993229bc75908b4ffee885c283b458808a012"
+    },
+    "Half": {
+      "source": "base",
+      "header": "public",
+      "sha256": "0f9f3827e25685349afa047ec1e1bc4307c11f595c4733b06376710bcdfa7bec"
+    },
+    "Windows": {
+      "source": "base",
+      "header": "public",
+      "sha256": "e545a4551d36635a3ca8b81de485fd03163d5bcc0cbebd1826f2e9b75f7e2e20"
+    },
+    "Enrich": {
+      "source": "base",
+      "header": "public",
+      "sha256": "77e8a35e0eeb9fcf6f501f9d601ae440132bed2dccd9b87d91b79a15aaf814c8"
+    },
+    "Alternative": {
+      "source": "base",
+      "header": "public",
+      "sha256": "9bff8c664f2b1157ba332783788c13f3a71de21023762b8a9d66f67f3de5298e"
+    },
+    "Dichotomy": {
+      "source": "base",
+      "header": "public",
+      "sha256": "a45c69d8fc7b1f0d73c4e42e17180d156613f96cdae225683b1bcb7b1cb297ba"
+    },
+    "Probes": {
+      "source": "base",
+      "header": "public",
+      "sha256": "becbfc9b7ab67ed94ccc0bc552e7329ae5d57fc71fca495a4bf8cb85d21c6534"
+    },
+    "Compress": {
+      "source": "base",
+      "header": "public",
+      "sha256": "ed4b83ede817ee7f27699354c743b3d0543bdebab343ba559bcd8f195041bb55"
+    },
+    "Cone": {
+      "source": "base",
+      "header": "public",
+      "sha256": "cd2e1440aafffac7d15aef3a844ba2d831278f41fa9fcb44e51f79dd95f793cc"
+    },
+    "Towers": {
+      "source": "base",
+      "header": "public",
+      "sha256": "5ef9385a74a76a9cc837fb75da492ba02b8f0402d93a714342784120842529f7"
+    },
+    "ClassicalSquares": {
+      "source": "base",
+      "header": "public",
+      "sha256": "53885117db42843f890758e658a7599529af4faeb14e36501c6d5f6e294c1343"
+    },
+    "Reverse": {
+      "source": "base",
+      "header": "public",
+      "sha256": "31b3b62ef189e989d729b75a1f157d2d817dc0d7b5f1502a90bd236a80070cb1"
+    },
+    "Eisenstein": {
+      "source": "base",
+      "header": "public",
+      "sha256": "2743026d28ab5ae86ef85c5066b45243e2aa73a2b71359ed54556422895f7a94"
+    },
+    "LinearSize": {
+      "source": "base",
+      "header": "public",
+      "sha256": "694d229fd9a15ca34e57e6061c28683e847e6486f92aeb5a14ad136b6c02a62b"
+    },
+    "Defects": {
+      "source": "base",
+      "header": "public",
+      "sha256": "9fd324901a456f748f5a339233cf9bdf0533bd8e10899edd398ce9487c737965"
+    },
+    "Periods": {
+      "source": "base",
+      "header": "public",
+      "sha256": "3c7f8d482c2dd65b53d657b2c7d8a9e10c1628d1fefccd5a7a1510821ad216b3"
+    },
+    "SquareAlgebra": {
+      "source": "base",
+      "header": "public",
+      "sha256": "1d347d4fbe5c04555a9985f9cb5c41ad055d9da225f0a0b750c39756e5055751"
+    },
+    "Truncate": {
+      "source": "base",
+      "header": "public",
+      "sha256": "fe831716a7fa7e7330e857d1073ee6aea9006e159db32bcc63cc9d09bb539fe7"
+    },
+    "Dyadic": {
+      "source": "base",
+      "header": "public",
+      "sha256": "e0a0e3fc4765e115ded4ac4135261af98b508f164e68b13d0d438ba9d0d439f6"
+    },
+    "Column": {
+      "source": "base",
+      "header": "public",
+      "sha256": "3ec2dd8560ab871746bab84194695b3f310749597924e3897f587131bf4ee548"
+    },
+    "Spikes": {
+      "source": "base",
+      "header": "public",
+      "sha256": "c0fbcf8ea9961e7663772c749e0162312aec171cdfd3fd61904e27aafb5e0bb4"
+    },
+    "GapScale": {
+      "source": "base",
+      "header": "public",
+      "sha256": "98618086c858320b8f36e5961d0da0b5c7945a10818463911367a8d43077a433"
+    },
+    "Bands": {
+      "source": "base",
+      "header": "public",
+      "sha256": "8d04857cdcdf845549011346cad1dfed7e393d01e3d36d900fdc33004d19fb12"
+    },
+    "Machines": {
+      "source": "base",
+      "header": "public",
+      "sha256": "8efe6e0cbe8dd7ab86d7cd101e093953cb8775c281ce951c67bee224198c48be"
+    },
+    "RankUpper": {
+      "source": "base",
+      "header": "public",
+      "sha256": "b7291d4730324b86b4638961f43df88945e3c3ccb39fb04d7e09fa20ba8ec320"
+    },
+    "Difference": {
+      "source": "base",
+      "header": "public",
+      "sha256": "d2c7ebafe0767fbcd5b9ed7182eab401a83c9a76a9ad938a5b6cf483d8540ec9"
+    },
+    "FiniteRank": {
+      "source": "base",
+      "header": "public",
+      "sha256": "71b73c469727cd65b2c1a4bed3703e1b97e9e343e90222237aeaa9796f9741ed"
+    },
+    "Simulate": {
+      "source": "base",
+      "header": "public",
+      "sha256": "d0faccdbd0f32a8ae4e49ea2b0da06e4c14e040e27e4d35bff5a8851611dae02"
+    },
+    "Promise": {
+      "source": "base",
+      "header": "public",
+      "sha256": "acec9ea95f3b96ba1527890c6b949e524e18c853d35e9dfe3ad2e9f70b2bb493"
+    },
+    "Interlace": {
+      "source": "base",
+      "header": "public",
+      "sha256": "4eea8f2e6b392dd10dcc09f6997bd7add18556a745082fa65f0bd9e2bdbde1e6"
+    },
+    "Ambiguous": {
+      "source": "base",
+      "header": "public",
+      "sha256": "cc1c997d8c0e4b830de197e8892a11a11a2fda72bd92b640b9d3bfb8983d71af"
+    },
+    "ScaleAlphabet": {
+      "source": "base",
+      "header": "public",
+      "sha256": "af9b57841dba2dfb80ac01e1e3f3c389944e39c8a5bef352ca7e9fddaa5e53e9"
+    },
+    "ScaleFloor": {
+      "source": "base",
+      "header": "public",
+      "sha256": "f9330551847ce7aa04324b5405bb7c87202cd9eecce14ec166e65a4e700d5537"
+    },
+    "ScaleSupply": {
+      "source": "base",
+      "header": "public",
+      "sha256": "6797089fa9aee98a64264f0f2a63ae58d2f55fcde89be67fd5e9f7ed700eb194"
+    },
+    "ScaleDigits": {
+      "source": "base",
+      "header": "public",
+      "sha256": "af6ebd97f6b3d6d367448a914cdd43df1751cee724f6a8c780bf82bff97c503a"
+    },
+    "ScaleBlock": {
+      "source": "base",
+      "header": "public",
+      "sha256": "b389ed206e126a30741d075b7819d8cfb47e8daadae2b056f81e1c5e481ea296"
+    },
+    "ScaleMajority": {
+      "source": "base",
+      "header": "public",
+      "sha256": "444f3150ae4f4e3753c4dd283db81ab2bfaf38184c96dfcaca670fc5e2c2f0ea"
+    },
+    "ScaleOverflow": {
+      "source": "base",
+      "header": "public",
+      "sha256": "4b8119198de0355abc7b38f6c0cebdca0c4394eebe2fbd9ed5e382ce633503a6"
+    },
+    "ScaleSelect": {
+      "source": "base",
+      "header": "public",
+      "sha256": "3d395fc7d829a51fcf3d24d32f792972e1411e5b2955894be55f6dfeea810284"
+    },
+    "ScalePressure": {
+      "source": "base",
+      "header": "public",
+      "sha256": "0bca1dc456a022439bea5bf5191463d1552a9ff2123e2df728239dc755a0daf0"
+    },
+    "ScaleInput": {
+      "source": "base",
+      "header": "public",
+      "sha256": "5db90fe957d548b1a9b7d69b32745f18b528249d7044e16c2659d59427efdf36"
+    },
+    "ScaleFamilies": {
+      "source": "base",
+      "header": "public",
+      "sha256": "31e8a8243b98d0ac131f97fdee111271e187c84c02ec6b3c541e250d20414e38"
+    },
+    "StencilCore": {
+      "source": "base",
+      "header": "public",
+      "sha256": "11ee52a22aff094ad541d707bedcb286939193d0d19daa63c5aeaaa580258e71"
+    },
+    "StencilPath": {
+      "source": "base",
+      "header": "public",
+      "sha256": "446ad4de4615670671c24dd25c424cdafd17c9abf4e3e21f8f5257e87133fa6d"
+    },
+    "StencilStars": {
+      "source": "base",
+      "header": "public",
+      "sha256": "489a210cb49639de5eb5a11f1d9a99d7396d3e92fc596f5baf14de85bb8d6622"
+    },
+    "StencilTest": {
+      "source": "base",
+      "header": "public",
+      "sha256": "4527f626fbf97a4d5ba85d7aa086d8773a37c3ac7ef4b5eae3956aa999f2843a"
+    },
+    "StencilUniform": {
+      "source": "base",
+      "header": "public",
+      "sha256": "e2b90cd8a488fde2124a4f8aa0969c825cc9432dadd9c3f515d0f92aff636149"
+    },
+    "StencilDense": {
+      "source": "base",
+      "header": "public",
+      "sha256": "cb52464f84572060506122b32f2348ded227cc9294c6f5916704666038ed3234"
+    },
+    "StencilCode": {
+      "source": "base",
+      "header": "public",
+      "sha256": "9f075debef59e66452de2c1a5ce21a43dd5fb625487750f8130134f2b6b89363"
+    },
+    "StencilLower": {
+      "source": "base",
+      "header": "public",
+      "sha256": "2da3599896837dcff1ec1dc16f35f3d6b9225ca488e6c3191b13bba073122387"
+    },
+    "StencilDisplay": {
+      "source": "base",
+      "header": "public",
+      "sha256": "fd9ac1ce416ba62dc1e25a880fffe17460ca13dc3cc4219e2366adb690a3d0da"
+    },
+    "StencilCriterion": {
+      "source": "base",
+      "header": "public",
+      "sha256": "3171ab8dee39539418ecbcc0783287542871147a85fd6575ac5fa8d59100e708"
+    },
+    "StencilBudget": {
+      "source": "base",
+      "header": "public",
+      "sha256": "845d2cb2a1b2fb585033ff983b9f49fa574a3c4a56cf2f8172a14cc83bf61491"
+    },
+    "StencilScales": {
+      "source": "base",
+      "header": "public",
+      "sha256": "9a5129611ccb3466ec0855a37e159fc4491ae176e00a87ac5f670961f0ca6b2a"
+    },
+    "GreedyRows": {
+      "source": "base",
+      "header": "public",
+      "sha256": "992e8a6154158fd2aeba31ddebfc621769d3eeac1ee0eebd32d23f13b44a436f"
+    },
+    "ShortDisplay": {
+      "source": "base",
+      "header": "public",
+      "sha256": "69778d76e1f8abadf4288b4f8b904b3555bcadf99ad32cb64ec0e09f9b128a11"
+    },
+    "Spaced": {
+      "source": "base",
+      "header": "public",
+      "sha256": "5eb429550b19f1391d36e679742a07fd31b82d32b842f5b8984b95233fffd23c"
+    },
+    "Transversal": {
+      "source": "base",
+      "header": "public",
+      "sha256": "04da31ec58bb767dc0c2ea31f93b26e9388b9b9af06f4ab94ca446d8c20e1ba5"
+    },
+    "FixedLaw": {
+      "source": "base",
+      "header": "public",
+      "sha256": "6cffce87fdfa01dc723157e0684977fd008c7dda3356c1a566e0b2939dc39b90"
+    },
+    "TrianglePair": {
+      "source": "base",
+      "header": "public",
+      "sha256": "68f1b68fbc78cbf1ef173864fce381bf7c7693b7d03d622bdb70b7020d0cec49"
+    },
+    "TriangleDisplay": {
+      "source": "base",
+      "header": "public",
+      "sha256": "9c5bc3c0698911a2b65079a36304b458ddce203d6626a53f08ee18f7e55e2af4"
+    },
+    "DisplayExamples": {
+      "source": "base",
+      "header": "public",
+      "sha256": "ff6d54e65110502147ddbdcb61ae51ecfe55e3ab2192b1632996636fab016420"
+    },
+    "TriangleOrders": {
+      "source": "base",
+      "header": "public",
+      "sha256": "0b7c780b72ae433b8b691f8098f057bd3410649030cd60237944f576493bbe2c"
+    },
+    "Decision": {
+      "source": "base",
+      "header": "public",
+      "sha256": "f22987d2b27fe22530b98b92a91fb40da4e4cfdbc8c484a76e4bbed7f766d944"
+    },
+    "Together": {
+      "source": "base",
+      "header": "public",
+      "sha256": "298b71ef7c55ef44e6272333e91f19397f5e24e1f6c53aa15fbf24f8087ccc80"
+    },
+    "TopologyTest": {
+      "source": "base",
+      "header": "public",
+      "sha256": "deb47ebf58469d39484c516f7287a5ae1237ddcda9ea07ab3b0d629ef8dbdb2d"
+    },
+    "Limits": {
+      "source": "base",
+      "header": "public",
+      "sha256": "7e8d78aac2acaf982e7eb25f26738f79d50f797e6e3f3fddd4bf1a64692edab1"
+    },
+    "Four": {
+      "source": "base",
+      "header": "public",
+      "sha256": "e756b6cc716debc93de577624b83b01b4e180cc300190a93d9bb70c4ce796938"
+    },
+    "Three": {
+      "source": "base",
+      "header": "public",
+      "sha256": "9d83b92d3ccb21db96f28f0a495a78b7f72b1cb9a05a97e5e641afbed0301e68"
+    },
+    "Cliques": {
+      "source": "base",
+      "header": "public",
+      "sha256": "895af19df72fc9cf98667417f65b281ade07bbb78927cbc6cee286e1b7afb6cc"
+    },
+    "FourExamples": {
+      "source": "base",
+      "header": "public",
+      "sha256": "19ef0df8cc24487d447e455fe952eb8d013ca10570f748e8c30302904fc8af92"
+    },
+    "Review4": {
+      "source": "base",
+      "header": "public",
+      "sha256": "ffd197306e3cd07a102a1261b1b9560f6721a0fa02a590bcfa53855af4a803f3"
+    },
+    "Audit": {
+      "source": "base",
+      "header": "public",
+      "sha256": "c98530f79df8a89b8359610c4fd9e415ad4a9ac0ea4220b805176a1601e95a11"
+    },
+    "ExplicitBasis": {
+      "source": "sharpness",
+      "header": "public",
+      "sha256": "df4129143466b0d4343321b4da717a8bc7db8b9ec356dd097fd4dd1c47258531"
+    }
+  }
+}

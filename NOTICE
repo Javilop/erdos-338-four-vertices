@@ -1,0 +1,34 @@
+Four vertices detect equality of additive orders
+Er Magnific project, coordinated by Javi Lopez, 2026
+
+This source distribution uses the Apache License, Version 2.0. The licence for
+this repository leaves the licences of referenced publications, external
+libraries and linked materials unchanged.
+
+Formal Conjectures
+Copyright 2026 The Formal Conjectures Authors.
+https://github.com/google-deepmind/formal-conjectures/blob/1076d77b36b87e3b467fa87052a97951773191e9/FormalConjectures/ErdosProblems/338.lean
+https://github.com/Javilop/formal-conjectures/blob/1ee2cce4629e2c6152d62e4788f38af396ea4539/FormalConjectures/ErdosProblems/338.lean
+Challenge.lean and Solution.lean adapt the equality question and the project's
+proposed graph answer. The module headers, imports, documentation and proof
+bodies are adapted for comparison. Catalogue attributes, unrelated statements
+and two test lemmas are omitted. The sharpness statement is added.
+
+Rahim Iqbal, Erdős Problem #338
+https://github.com/abdulrahimiqbal/erdos338-complete/tree/07b506a8eb99095f154b56002b11b180aa406512
+Erdos338.lean and all ten files under Erdos338/ are reproduced without
+changes under Apache-2.0. The four order definitions in the Challenge also
+appear in Erdos338/Defs.lean. The Lean toolchain and Lake manifest are the
+original pinned files. The Lake configuration is adapted for the present
+targets. The original source checksums are recorded in provenance/iqbal.sha256.
+
+Er Magnific, Javi Lopez
+https://github.com/Javilop/erdos-338-restricted-order/tree/f5c7e87e000cfc99524b47696b660060d33a0c69
+https://github.com/Javilop/erdos-338-restricted-order/blob/681ed602dd3016a4548f9e700a32c9a2b469e683/ExplicitBasis.lean
+The project contributes the graph test, its proof, the sharpness example and
+the broader audit. Of 122 original project files, 114 receive a module header,
+public imports and an exposed public section. Eight already use modules.
+ExplicitBasis.lean receives the same header transformation. The statements and
+proofs underneath these headers are unchanged. The new verify.py adapts the
+original Python verifier to a self-contained source tree and separate Solution.
+See formalization.yaml for a description of the automated and human roles.

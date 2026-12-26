@@ -1,0 +1,184 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/99c678e569c7c4c0772db297c5ddd5e4c9b6322e/schema/v0.4.schema.json
+version: "v0.4"
+
+project:
+  name: "Four vertices detect equality of additive orders (Erdős 338, part iii)"
+  description: >-
+    We characterize equality of ordinary and restricted orders of asymptotic
+    bases of the natural numbers. Let h be the least ordinary order of A.
+    Choose m distinct totals, each obtainable with at most h positive terms
+    from A and a repetition. Keep just the set P of sums of two different
+    chosen totals. The vertices are sums of at most h distinct elements of A,
+    including the empty sum. Join two different vertices if their sum is in P.
+    The two orders agree if and only if there is an m for which every such
+    choice produces a four-clique. This works at every ordinary order. An
+    explicit basis of ordinary order two and restricted order three gives a
+    sharpness example. Every six distinct positive inputs yield a triangle
+    for this basis at budget two, yet the four-clique condition fails.
+    The result supplies a criterion for the equality question in Remark 3(iii)
+    of Erdős and Graham. It does not give a procedure for finding m on
+    arbitrary infinite inputs.
+  authors: ["Javi Lopez"]
+  responsible_maintainers: ["Javi Lopez"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.NT", "math.CO"]
+  msc2020: ["11B13", "05C69"]
+
+sources:
+  - title: "Four vertices detect equality of additive orders"
+    authors: ["Javi Lopez"]
+    type: "original-proof"
+    relationship: "other"
+    id: "https://github.com/Javilop/erdos-338-restricted-order/blob/fe3dc1ce0e5372a87f6b8a62bfc62475d0e70d96/papers/four-vertices.pdf"
+    location: "Sections 1 to 3, with the formal correspondence in Section 7"
+    note: >-
+      The four-vertex theorem and the sharpness construction were developed
+      in this project. The project recorded them in Lean before assembling
+      the short manuscript. This entry describes the project's own argument.
+      The graph test and the example are the two claims submitted for comparison.
+  - title: "On bases with an exact order"
+    authors: ["Paul Erdős", "Ronald L. Graham"]
+    id: "https://www.renyi.hu/~p_erdos/1980-22.pdf#page=6"
+    type: "paper"
+    location: "Acta Arithmetica 37 (1980), 201–207, Remark 3(iii) on p. 206"
+    relationship: "background"
+    note: >-
+      Source of the question about equality of orders. We follow the
+      at-most convention of the corresponding Formal Conjectures statement.
+      The present graph criterion is a proposed answer to that question.
+  - title: "On a Problem of Erdős and Graham Related to Restricted Order"
+    authors: ["Shi-Qiang Chen", "Quan-Hui Yang", "Lilu Zhao"]
+    id: "https://arxiv.org/abs/2611.33191v2"
+    type: "paper"
+    relationship: "background"
+    note: >-
+      The existence question in part (i) is separate. Its answer provides
+      context for part (iii). Neither compared theorem assumes that result.
+
+related_formalizations:
+  - id: "https://github.com/Leo66Gao/solved-conjectures/tree/654a6cd3a1ce8e6059fe299bef135239c1c1d6dd/erdos-338"
+    relationship: "independent"
+    note: >-
+      Leo Gao supplied an earlier criterion at all finite ordinary orders.
+      It uses the incidence of ordinary completions separately for each
+      sufficiently large target. Our test uses the pair sums of a selection
+      of repeated totals. We neither use that proof nor claim priority for
+      the existence of an all-order characterization.
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/1076d77b36b87e3b467fa87052a97951773191e9/FormalConjectures/ErdosProblems/338.lean"
+    relationship: "builds-on"
+    note: >-
+      The four order definitions and equality statement come from this catalogue.
+      We supply an explicit answer and prove the resulting statement.
+  - id: "https://github.com/Javilop/formal-conjectures/blob/1ee2cce4629e2c6152d62e4788f38af396ea4539/FormalConjectures/ErdosProblems/338.lean"
+    relationship: "other"
+    note: >-
+      The project fork gives the five graph definitions and the proposed
+      answer used here. That proposal does not imply acceptance by the catalogue.
+  - id: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000029&version=1"
+    relationship: "builds-on"
+    note: >-
+      Rahim Iqbal formalized results on existence, uniform bounds, the order-two
+      case of equality and topological obstructions. We use his four order
+      definitions and sumset notation verbatim. The full audit includes his
+      eleven original modules at 07b506a8eb99095f154b56002b11b180aa406512.
+      Of these, the compared proof imports only Erdos338.Defs.
+  - id: "https://github.com/Javilop/erdos-338-restricted-order/tree/f5c7e87e000cfc99524b47696b660060d33a0c69"
+    relationship: "adapts"
+    note: >-
+      This is a module-system port of the same team's proof development,
+      including its earlier sunflower characterization. The two compared
+      statements use the graph criterion. Decision.lean encodes the earlier
+      answer and is confined to the separate audit.
+  - id: "https://github.com/Javilop/erdos-338-restricted-order/blob/681ed602dd3016a4548f9e700a32c9a2b469e683/ExplicitBasis.lean"
+    relationship: "adapts"
+    note: >-
+      The same project's later proof of the exact orders and other properties
+      of the displayed basis supplies the second statement in full here.
+
+status:
+  scope: >-
+    Two unconditional claims are compared. The first is the filled equivalence
+    for every basis. The second gives a set with exact orders two and three,
+    infinitely many specified failures of the two-term distinct representation,
+    the triangle test with six positive inputs, the triangle analogue of the
+    criterion, and failure of the four-clique test. Other results in the full
+    audit are outside these claims. The two deliberate theorem placeholders
+    in Challenge.lean are excluded from the counts below.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: "Erdos338.erdos_338.variants.eq_order"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+    - declaration: "Erdos338.fourCliqueSharp"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6"]
+      framework: "OpenAI Codex (Astra)"
+      tool_setup: >-
+        Developed the four-vertex argument, the sharpness example and Lean
+        proofs, drafted the mathematical account, ported the modules and ran
+        local compilation, mutation checks and kernel replays.
+    - method: "agent"
+      models: ["Claude"]
+      framework: "Claude"
+      tool_setup: >-
+        Coordinated publication checks and provided adversarial reviews of
+        the reasoning, exposition and statement alignment. Prepared the
+        proposed catalogue edit and its independent comparison.
+  notes: >-
+    Javi Lopez directed the project. Its name Er Magnific acknowledges
+    Magnific's support for computation. The credits for the underlying Lean
+    developments remain with their authors.
+
+review:
+  status: "agent-reviewed"
+  reviewers: ["Claude", "OpenAI Codex (Astra)"]
+  notes: >-
+    The agents made repeated critical readings and tested modified claims.
+    The comparison and extra checks are described in the README. No human
+    peer review or endorsement by a problem catalogue is claimed.
+
+fidelity:
+  divergences: >-
+    The original question requests a characterization. Formal Conjectures
+    leaves the answer unspecified. The submitted Challenge fixes that answer,
+    including the least ordinary order, before checking its equivalence.
+    All sums use at most the indicated number of terms. The four order
+    definitions permit zero in the set. Repeated inputs require positive terms,
+    as zero can be dropped. Nonbases are outside the first theorem.
+    A finite choice is encoded by an increasing sequence with only its first
+    m values used. The result gives no uniform bound on m and no new standalone
+    proof about the classical examples. The adequacy of the characterization
+    as an answer to the historical question remains a matter for readers.
+
+alignment:
+  namespace: "Erdos338"
+  statements:
+    - source: "Four vertices detect equality of additive orders, Sections 1 and 2"
+      lean: "Erdos338.erdos_338.variants.eq_order"
+      module: "Solution"
+      status: "proved"
+      note: "The answer unfolds definitionally to Erdos338.Four.answer."
+    - source: "Four vertices detect equality of additive orders, Section 3"
+      lean: "Erdos338.fourCliqueSharp"
+      module: "Solution"
+      status: "proved"
+      note: "The set is fixed in the Challenge. The proof uses Four.Sharp.explicit_counterexample."
+
+acknowledgements: >-
+  We thank the Lean and Mathlib communities, the Formal Conjectures authors
+  and Rahim Iqbal for their public work. See NOTICE for the exact sources.
